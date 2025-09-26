@@ -59,5 +59,6 @@ A fun little game where you can play Rock-Paper-Scissors against a computer bot.
 
 ## 🧑‍💻 Project By:
 
-Your Name(s)  
-Your School / Class / Section
+Your Name-: Charisma Paul, Sanshita Yelina Ekka 
+Your College / Class / Section=: Mount Carmel College, 3 Bsc Data Science 
+
